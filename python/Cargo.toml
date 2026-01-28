@@ -1,0 +1,16 @@
+[package]
+name = "snap7-rs-python"
+version = "0.1.0"
+edition = "2021"
+description = "Python bindings for snap7-rs"
+license = "LGPL-3.0"
+
+[lib]
+name = "snap7_rs_py"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.24", features = ["extension-module"] }
+pyo3-async-runtimes = { version = "0.24", features = ["tokio-runtime"] }
+snap7-rs = { path = "..", features = ["async"] }
+tokio = { version = "1", features = ["rt-multi-thread", "sync"] }

@@ -1,0 +1,66 @@
+[package]
+name = "snap7-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["snap7-rs contributors"]
+license = "Apache-2.0"
+description = "Pure Rust implementation of Snap7 - Ethernet communication with Siemens S7 PLCs"
+repository = "https://github.com/yourusername/snap7-rs"
+keywords = ["plc", "siemens", "s7", "industrial", "automation"]
+categories = ["embedded", "network-programming", "hardware-support"]
+readme = "README.md"
+
+[lib]
+name = "snap7_rs"
+crate-type = ["lib", "cdylib"]
+
+[dependencies]
+# Error handling
+thiserror = "2.0"
+
+# Async runtime
+tokio = { version = "1.43", features = ["full"] }
+
+# Byte manipulation
+bytes = "1.9"
+byteorder = "1.5"
+
+# Logging
+log = "0.4"
+tracing = "0.1"
+
+# Time handling
+chrono = "0.4"
+
+# Bit manipulation
+bitflags = "2.8"
+
+# Derive macros
+num-derive = "0.4"
+num-traits = "0.2"
+
+[dev-dependencies]
+tokio-test = "0.4"
+tracing-subscriber = "0.3"
+
+[features]
+default = []
+async = []
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
+
+[[example]]
+name = "basic_client"
+path = "examples/basic_client.rs"
+
+[[example]]
+name = "async_client"
+path = "examples/async_client.rs"
+required-features = ["async"]

@@ -1,0 +1,157 @@
+# =============================================================================
+# Rust
+# =============================================================================
+
+# Build artifacts
+/target/
+**/target/
+
+# Cargo.lock for library (keep it for binary projects)
+# Cargo.lock
+
+# =============================================================================
+# Python
+# =============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Maturin
+python/*.so
+python/snap7_rs_py/*.so
+
+# =============================================================================
+# IDE / Editor
+# =============================================================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (PyCharm, CLion, IntelliJ)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# =============================================================================
+# OS Generated
+# =============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# =============================================================================
+# Project Specific
+# =============================================================================
+
+# Reference repos (too large to include)
+/repo/
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+.temp/
+
+# Coverage reports
+*.gcov
+*.gcda
+*.gcno
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+
+# Documentation builds
+/doc/build/
+
+# Local configuration
+.env
+.env.local
+*.local
+
+# Profiling
+*.prof
+
+# =============================================================================
+# Testing
+# =============================================================================
+
+# pytest
+.pytest_cache/
+.tox/
+.nox/
+
+# cargo test
+/test_results/
+
+# =============================================================================
+# Gemini Agent & Development Progress
+# =============================================================================
+.agent/
+.dev/
